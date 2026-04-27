@@ -1,0 +1,12 @@
+{
+  "name": "md2slides",
+  "version": "1.0.0",
+  "description": "Convert Markdown to THU-style HTML presentation",
+  "bin": { "md2slides": "./md2slides.js" },
+  "scripts": {
+    "test": "node md2slides.js ../share.md ../share-test.html && echo 'OK'"
+  },
+  "dependencies": {
+    "marked": "^9.0.0"
+  }
+}
